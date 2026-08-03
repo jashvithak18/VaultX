@@ -1,0 +1,53 @@
+# Maven Build Output
+target/
+*.pom
+*.war
+*.ear
+*.jar
+*.class
+
+# Bundled Maven (do not commit binary tools)
+apache-maven-3.9.6/
+
+# Node / Vite / Frontend
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Environment Variables — NEVER COMMIT SECRETS
+.env
+.env.*
+!.env.example
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.settings/
+.classpath
+.project
+.factorypath
+.metadata/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+
+# Logs
+*.log
+.mvn/wrapper/
+.rebel.xml
+.direnv/
+.envrc
+
+# Terraform
+.terraform/
+
+# Database Volume Data
+postgres-data/
+redis-data/
